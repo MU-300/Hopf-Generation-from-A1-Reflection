@@ -1,6 +1,6 @@
 # Hopf-Generation-from-A1-Reflection
-**最小鏡映 $A_1$ からのホップ束生成と正600胞体（$2I$）剰余類分解によるキラル次元降下**  
-*Algebraic Generation of Hopf Fibrations from $A_1$ Reflection and Chiral $H_4$ Coset Decomposition*
+**最小鏡映 $A_1$ からのホップ束生成と正600胞体（ $2I$ ）剰余類分解によるキラル次元降下**  
+Algebraic Generation of Hopf Fibrations from  $A_1$  Reflection and Chiral  $H_4$  Coset Decomposition
 
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
 
@@ -29,7 +29,7 @@ This repository formalizes—strictly without continuous spatial metrics or exte
 
 ---
 
-## 2. 正600胞体（120単元）の剰余類分解：$24 + 96 = 120$
+## 2. 正600胞体（120単元）の剰余類分解： $24 + 96 = 120$ 
 
 正600胞体の全120単元（ $2I$ ）は、正24胞体の24単元（フルヴィッツ単元群 $2T$）を正規部分群として含み、位数5の黄金比回転生成元
 $$\omega = \frac{1}{2}\left(\phi + \phi^{-1}i + j\right), \qquad \phi = \frac{1 + \sqrt{5}}{2}$$
@@ -39,9 +39,9 @@ $$2I = \underbrace{2T}_{\text{24個（基準骨格）}} \;\sqcup\; \underbrace{\
 
 位数10のクロック $q = \cos\frac{\pi}{5} + i\sin\frac{\pi}{5}$（ $36^\circ$   刻み）を作用させると、120頂点は**10頂点ずつの正十角形（ホップファイバー  $S^1$ ）12本**へと完全に分割される。
 
-| ホップファイバー層（計12本・120頂点） | 含まれる単元の内訳（$24 + 96$） | 幾何学的役割 |
+| ホップファイバー層（計12本・120頂点） | 含まれる単元の内訳（ $24 + 96$ ） | 幾何学的役割 |
 | :--- | :--- | :--- |
-|**① 中心極ファイバー（1本・10頂点）** | $\pm 1, \pm i$（2個）＋ 黄金比単元（8個） | 基準となる**$A_1$ コア軸** |
+|**① 中心極ファイバー（1本・10頂点）** | $\pm 1, \pm i$（2個）＋ 黄金比単元（8個） | 基準となる $A_1$ コア軸 |
 |**② 外周赤道ファイバー（1本・10頂点）** | $\pm j, \pm k$（2個）＋ 黄金比単元（8個） | 基準軸と直交する赤道大円 |
 |**③ 内側トーラス（5本・50頂点）** | 半整数単元 $\frac{1}{2}(\pm 1 \pm i \pm j \pm k)$（8個）＋ 黄金比単元（42個） | $A_1$ を5回対称に取り囲む内側ホップ輪 |
 |**④ 外側トーラス（5本・50頂点）** | 半整数単元 $\frac{1}{2}(\pm 1 \pm i \pm j \pm k)$（8個）＋ 黄金比単元（42個） | 内側トーラスを包み込む外側ホップ輪 |
