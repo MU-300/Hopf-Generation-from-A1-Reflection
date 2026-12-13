@@ -121,8 +121,8 @@ Because all 120 vertices of the 600-cell ($2I$) are partitioned without remainde
 ```text
   [8D E8 (240 roots)]  ──(P1 + P2 = 1)──>  [4D S3: H4 (120 units = 12 × 10)]
          ▲                                          │          ▲
-         │  (2) 位相再展開 (Phase Unfolding)        │          │  (1) 位相折り畳み (Phase Folding)
-         │      C10 後半位相・保存則による復元      ▼          │      右側 {5/2} ひずみ解放
+         │  (2) 位相再展開 (Phase Unfolding)         │          │  (1) 位相折り畳み (Phase Folding)
+         │      C10 後半位相・保存則による復元        ▼          │      右側 {5/2} ひずみ解放
          └───────────────────────────────  [2D S2: H3 (12 vertices) / 3D R3]
 
 ```
