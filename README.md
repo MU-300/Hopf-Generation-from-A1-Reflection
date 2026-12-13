@@ -2,6 +2,8 @@
 **最小鏡映 $A_1$ からのホップ束生成と正600胞体（ $2I$ ）剰余類分解によるキラル次元降下**  
 Algebraic Generation of Hopf Fibrations from  $A_1$  Reflection and Chiral  $H_4$  Coset Decomposition
 
+**Author / 著者:** Moriaki Mizuno (MU-300) 
+
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
 
 ---
